@@ -1,4 +1,4 @@
-# 🚀 AI Ticket System
+# 🚀 AI Ticket System (In progress, Keep update..)
 
 An AI-powered intelligent ticketing & anonymous community moderation system built for the **Google Cloud Rapid Agent Hackathon**.
 
@@ -113,7 +113,11 @@ npm run dev
 ---
 
 ## 📸 Demo
-(will record later)
+
+
+https://github.com/user-attachments/assets/60ea146e-99ab-4f2d-bc67-bc06fa6f3c7b
+
+
 
 * Ticket dashboard
 * AI classification UI
